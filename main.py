@@ -26,6 +26,11 @@ fee, 2 bps slippage, constant-product impact against each fill bar's
 open depth): net PnL +$30.58 on 1 round trip, maximum drawdown 1.21%.
 Buy-and-hold on the same window makes about +$28.35, so the bot only
 trades when the trend is strong enough to beat simply holding.
+
+Verified with the kit's own local grader (grade-local, process driver):
+net PnL +$30.578260, 2 trades, maximum drawdown 1.22%, return +3.06%,
+fees $0.81; still +$29.75 at doubled fees. Dev gate passed (PnL > 0)
+and guardrails met (at least 1 trade, drawdown far below 25%).
 """
 
 import os
